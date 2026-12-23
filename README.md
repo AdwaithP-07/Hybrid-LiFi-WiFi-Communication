@@ -143,12 +143,13 @@ Hybrid-LiFi-WiFi-Communication/
 ```
 
 ### My contribution
-### ESP32 Transmitter Development
+##**Infrared (IR) Uplink Communication**
 
-- Developed the ESP32-based transmitter module.
-- Implemented message processing and transmission logic.
-- Integrated visible LED-based LiFi downlink communication.
-- Worked on Wi-Fi connectivity as part of the hybrid communication system.
+- Developed and implemented the Infrared (IR) uplink communication module.
+- Worked on transmitting data from the receiver side to the transmitter using infrared signals.
+- Implemented IR-based signal transmission and reception logic.
+- Contributed to integrating the IR communication module with the overall hybrid communication system.
+- Worked on testing and ensuring reliable bidirectional communication between the devices.
 
 ## 👥 Project Team & Contributions
 
